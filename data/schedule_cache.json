@@ -43871,7 +43871,7 @@
   },
   "20261205": {
     "is_locked": false,
-    "last_fetched": 1796510332.8253384,
+    "last_fetched": 1796510721.2175772,
     "raw_events": [
       {
         "id": "401879213",
@@ -53278,8 +53278,8 @@
             },
             "tickets": [
               {
-                "summary": "Tickets as low as $75",
-                "numberAvailable": 695,
+                "summary": "Tickets as low as $78",
+                "numberAvailable": 671,
                 "links": [
                   {
                     "href": "https://www.vividseats.com/new-england-revolution-tickets-gillette-stadium-12-5-2026--sports-mls/production/7710440?wsUser=717"
@@ -75170,16 +75170,16 @@
             "recent": true,
             "status": {
               "clock": 7200.0,
-              "displayClock": "120'+1'",
-              "period": 4,
+              "displayClock": "120'",
+              "period": 5,
               "type": {
-                "id": "54",
-                "name": "STATUS_END_OF_EXTRATIME",
+                "id": "44",
+                "name": "STATUS_SHOOTOUT",
                 "state": "in",
                 "completed": false,
-                "description": "End of Extra Time",
-                "detail": "AET-pens",
-                "shortDetail": "AET-pens"
+                "description": "Shootout",
+                "detail": "Penalties",
+                "shortDetail": "Pens"
               }
             },
             "venue": {
@@ -75235,6 +75235,7 @@
                 "winner": false,
                 "form": "DWWLW",
                 "score": "3",
+                "shootoutScore": 1,
                 "team": {
                   "id": "642",
                   "uid": "s:600~t:642",
@@ -75369,7 +75370,7 @@
                   {
                     "name": "shotAssists",
                     "abbreviation": "SHAST",
-                    "displayValue": "14"
+                    "displayValue": "15"
                   },
                   {
                     "name": "shotsOnTarget",
@@ -75384,7 +75385,7 @@
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "33"
+                    "displayValue": "34"
                   }
                 ]
               },
@@ -75397,6 +75398,7 @@
                 "winner": false,
                 "form": "DWLDD",
                 "score": "3",
+                "shootoutScore": 0,
                 "team": {
                   "id": "319",
                   "uid": "s:600~t:319",
@@ -76055,6 +76057,94 @@
                 "penaltyKick": false,
                 "ownGoal": false,
                 "shootout": false
+              },
+              {
+                "type": {
+                  "id": "94",
+                  "text": "Yellow Card"
+                },
+                "clock": {
+                  "value": 7200.0,
+                  "displayValue": "120'+1'"
+                },
+                "team": {
+                  "id": "319"
+                },
+                "scoreValue": 0,
+                "scoringPlay": false,
+                "redCard": false,
+                "yellowCard": true,
+                "penaltyKick": false,
+                "ownGoal": false,
+                "shootout": false,
+                "athletesInvolved": [
+                  {
+                    "id": "3101070",
+                    "displayName": "Richard Faakye",
+                    "shortName": "R. Faakye",
+                    "fullName": "Richard Faakye",
+                    "jersey": "6",
+                    "team": {
+                      "id": "319"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/soccer/player/_/id/3101070/richard-faakye",
+                        "isHidden": false
+                      }
+                    ],
+                    "position": "CD-L"
+                  }
+                ]
+              },
+              {
+                "type": {
+                  "id": "104",
+                  "text": "Penalty - Scored"
+                },
+                "clock": {
+                  "value": 7200.0,
+                  "displayValue": "120'"
+                },
+                "team": {
+                  "id": "642"
+                },
+                "scoreValue": 1,
+                "scoringPlay": true,
+                "redCard": false,
+                "yellowCard": false,
+                "penaltyKick": true,
+                "ownGoal": false,
+                "shootout": true,
+                "athletesInvolved": [
+                  {
+                    "id": "306779",
+                    "displayName": "Keaton Ward",
+                    "shortName": "K. Ward",
+                    "fullName": "Keaton Ward",
+                    "jersey": "10",
+                    "team": {
+                      "id": "642"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/soccer/player/_/id/306779/keaton-ward",
+                        "isHidden": false
+                      }
+                    ],
+                    "position": "SUB"
+                  }
+                ]
               }
             ],
             "odds": [
@@ -76305,16 +76395,16 @@
         ],
         "status": {
           "clock": 7200.0,
-          "displayClock": "120'+1'",
-          "period": 4,
+          "displayClock": "120'",
+          "period": 5,
           "type": {
-            "id": "54",
-            "name": "STATUS_END_OF_EXTRATIME",
+            "id": "44",
+            "name": "STATUS_SHOOTOUT",
             "state": "in",
             "completed": false,
-            "description": "End of Extra Time",
-            "detail": "AET-pens",
-            "shortDetail": "AET-pens"
+            "description": "Shootout",
+            "detail": "Penalties",
+            "shortDetail": "Pens"
           }
         },
         "venue": {
@@ -106897,7 +106987,7 @@
                     },
                     "close": {
                       "line": "u3.5",
-                      "odds": "-170",
+                      "odds": "-165",
                       "link": {
                         "rel": [
                           "under",
@@ -108108,7 +108198,7 @@
             "startDate": "2026-12-05T14:40Z",
             "attendance": 0,
             "timeValid": true,
-            "recent": true,
+            "recent": false,
             "status": {
               "clock": 5400.0,
               "displayClock": "90'+3'",
@@ -146308,8 +146398,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 4440.0,
-              "displayClock": "74'",
+              "clock": 4860.0,
+              "displayClock": "81'",
               "period": 2,
               "type": {
                 "id": "26",
@@ -146317,8 +146407,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "Second Half",
-                "detail": "74'",
-                "shortDetail": "74'"
+                "detail": "81'",
+                "shortDetail": "81'"
               }
             },
             "venue": {
@@ -146471,7 +146561,7 @@
                   {
                     "name": "foulsCommitted",
                     "abbreviation": "FC",
-                    "displayValue": "10"
+                    "displayValue": "11"
                   },
                   {
                     "name": "wonCorners",
@@ -146486,7 +146576,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "42.1"
+                    "displayValue": "41.4"
                   },
                   {
                     "name": "shotAssists",
@@ -146656,7 +146746,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "57.9"
+                    "displayValue": "58.6"
                   },
                   {
                     "name": "shotAssists",
@@ -146989,6 +147079,50 @@
                     "position": "SUB"
                   }
                 ]
+              },
+              {
+                "type": {
+                  "id": "93",
+                  "text": "Red Card"
+                },
+                "clock": {
+                  "value": 4683.0,
+                  "displayValue": "79'"
+                },
+                "team": {
+                  "id": "19195"
+                },
+                "scoreValue": 0,
+                "scoringPlay": false,
+                "redCard": true,
+                "yellowCard": false,
+                "penaltyKick": false,
+                "ownGoal": false,
+                "shootout": false,
+                "athletesInvolved": [
+                  {
+                    "id": "283612",
+                    "displayName": "Marcos Arturia",
+                    "shortName": "M. Arturia",
+                    "fullName": "Marcos Arturia",
+                    "jersey": "26",
+                    "team": {
+                      "id": "19195"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/soccer/player/_/id/283612/marcos-arturia",
+                        "isHidden": false
+                      }
+                    ],
+                    "position": "SUB"
+                  }
+                ]
               }
             ],
             "odds": [
@@ -147045,7 +147179,7 @@
                     },
                     "current": {
                       "line": "o1.5",
-                      "odds": "-121",
+                      "odds": "+115",
                       "link": {
                         "rel": [
                           "over",
@@ -147077,7 +147211,7 @@
                     },
                     "current": {
                       "line": "u1.5",
-                      "odds": "-118",
+                      "odds": "-165",
                       "link": {
                         "rel": [
                           "under",
@@ -147113,7 +147247,7 @@
                     },
                     "current": {
                       "line": "-0.5",
-                      "odds": "-425",
+                      "odds": "-320",
                       "link": {
                         "rel": [
                           "homeSpread",
@@ -147145,7 +147279,7 @@
                     },
                     "current": {
                       "line": "+0.5",
-                      "odds": "+255",
+                      "odds": "+205",
                       "link": {
                         "rel": [
                           "awaySpread",
@@ -147178,7 +147312,7 @@
                       "odds": "+120"
                     },
                     "current": {
-                      "odds": "-380",
+                      "odds": "-295",
                       "link": {
                         "rel": [
                           "home",
@@ -147206,7 +147340,7 @@
                       "odds": "+190"
                     },
                     "current": {
-                      "odds": "+2000",
+                      "odds": "+1600",
                       "link": {
                         "rel": [
                           "away",
@@ -147234,7 +147368,7 @@
                       "odds": "+290"
                     },
                     "current": {
-                      "odds": "+340",
+                      "odds": "+285",
                       "link": {
                         "rel": [
                           "draw",
@@ -147264,8 +147398,8 @@
           }
         ],
         "status": {
-          "clock": 4440.0,
-          "displayClock": "74'",
+          "clock": 4860.0,
+          "displayClock": "81'",
           "period": 2,
           "type": {
             "id": "26",
@@ -147273,8 +147407,8 @@
             "state": "in",
             "completed": false,
             "description": "Second Half",
-            "detail": "74'",
-            "shortDetail": "74'"
+            "detail": "81'",
+            "shortDetail": "81'"
           }
         },
         "venue": {
@@ -147346,8 +147480,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 4500.0,
-              "displayClock": "75'",
+              "clock": 4860.0,
+              "displayClock": "81'",
               "period": 2,
               "type": {
                 "id": "26",
@@ -147355,8 +147489,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "Second Half",
-                "detail": "75'",
-                "shortDetail": "75'"
+                "detail": "81'",
+                "shortDetail": "81'"
               }
             },
             "venue": {
@@ -147556,7 +147690,7 @@
                 "homeAway": "away",
                 "winner": false,
                 "form": "DWLLW",
-                "score": "0",
+                "score": "1",
                 "records": [
                   {
                     "name": "All Splits",
@@ -147709,7 +147843,7 @@
                   {
                     "name": "totalGoals",
                     "abbreviation": "G",
-                    "displayValue": "0"
+                    "displayValue": "1"
                   },
                   {
                     "name": "totalShots",
@@ -147895,6 +148029,94 @@
                     "position": "SUB"
                   }
                 ]
+              },
+              {
+                "type": {
+                  "id": "70",
+                  "text": "Goal"
+                },
+                "clock": {
+                  "value": 4440.0,
+                  "displayValue": "74'"
+                },
+                "team": {
+                  "id": "7427"
+                },
+                "scoreValue": 1,
+                "scoringPlay": true,
+                "redCard": false,
+                "yellowCard": false,
+                "penaltyKick": false,
+                "ownGoal": false,
+                "shootout": false,
+                "athletesInvolved": [
+                  {
+                    "id": "149819",
+                    "displayName": "Gabriel Graciani",
+                    "shortName": "G. Graciani",
+                    "fullName": "Gabriel Graciani",
+                    "jersey": "8",
+                    "team": {
+                      "id": "7427"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/soccer/player/_/id/149819/gabriel-graciani",
+                        "isHidden": false
+                      }
+                    ],
+                    "position": "SUB"
+                  }
+                ]
+              },
+              {
+                "type": {
+                  "id": "94",
+                  "text": "Yellow Card"
+                },
+                "clock": {
+                  "value": 4560.0,
+                  "displayValue": "76'"
+                },
+                "team": {
+                  "id": "4134"
+                },
+                "scoreValue": 0,
+                "scoringPlay": false,
+                "redCard": false,
+                "yellowCard": true,
+                "penaltyKick": false,
+                "ownGoal": false,
+                "shootout": false,
+                "athletesInvolved": [
+                  {
+                    "id": "48664",
+                    "displayName": "Claudio Torres",
+                    "shortName": "C. Torres",
+                    "fullName": "Claudio Torres",
+                    "jersey": "29",
+                    "team": {
+                      "id": "4134"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/soccer/player/_/id/48664/claudio-torres",
+                        "isHidden": false
+                      }
+                    ],
+                    "position": "SUB"
+                  }
+                ]
               }
             ],
             "odds": [
@@ -147950,13 +148172,14 @@
                       "odds": "-140"
                     },
                     "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
+                      "line": "o2.5",
+                      "odds": "-105",
                       "link": {
                         "rel": [
                           "over",
                           "bets"
                         ],
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116474%3Foutcomes%3D0OU87489304O250_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -147965,7 +148188,7 @@
                             "gameId": 401850710,
                             "betSide": "over",
                             "betType": "straight",
-                            "betDetails": "Over:null"
+                            "betDetails": "Over:2.5"
                           }
                         }
                       }
@@ -147981,13 +148204,14 @@
                       "odds": "+105"
                     },
                     "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
+                      "line": "u2.5",
+                      "odds": "-135",
                       "link": {
                         "rel": [
                           "under",
                           "bets"
                         ],
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116474%3Foutcomes%3D0OU87489304U250_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -147996,7 +148220,7 @@
                             "gameId": 401850710,
                             "betSide": "under",
                             "betType": "straight",
-                            "betDetails": "Under:null"
+                            "betDetails": "Under:2.5"
                           }
                         }
                       }
@@ -148016,13 +148240,14 @@
                       "odds": "-145"
                     },
                     "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
+                      "line": "+0.5",
+                      "odds": "-360",
                       "link": {
                         "rel": [
                           "homeSpread",
                           "bets"
                         ],
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116474%3Foutcomes%3D0HC87489305P50_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -148031,7 +148256,7 @@
                             "gameId": 401850710,
                             "betSide": "home",
                             "betType": "straight",
-                            "betDetails": "Spread:HUAnull"
+                            "betDetails": "Spread:HUA+0.5"
                           }
                         }
                       }
@@ -148047,13 +148272,14 @@
                       "odds": "+105"
                     },
                     "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
+                      "line": "-0.5",
+                      "odds": "+225",
                       "link": {
                         "rel": [
                           "awaySpread",
                           "bets"
                         ],
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116474%3Foutcomes%3D0HC87489305N50_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -148062,7 +148288,7 @@
                             "gameId": 401850710,
                             "betSide": "away",
                             "betType": "straight",
-                            "betDetails": "Spread:\u00d1UBnull"
+                            "betDetails": "Spread:\u00d1UB-0.5"
                           }
                         }
                       }
@@ -148080,12 +148306,13 @@
                       "odds": "+220"
                     },
                     "current": {
-                      "odds": "OFF",
+                      "odds": "+500",
                       "link": {
                         "rel": [
                           "home",
                           "bets"
                         ],
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116474%3Foutcomes%3D0ML87489299_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -148107,12 +148334,13 @@
                       "odds": "+110"
                     },
                     "current": {
-                      "odds": "OFF",
+                      "odds": "+250",
                       "link": {
                         "rel": [
                           "away",
                           "bets"
                         ],
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116474%3Foutcomes%3D0ML87489299_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -148132,6 +148360,26 @@
                     },
                     "close": {
                       "odds": "+270"
+                    },
+                    "current": {
+                      "odds": "-160",
+                      "link": {
+                        "rel": [
+                          "draw",
+                          "bets"
+                        ],
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116474%3Foutcomes%3D0ML87489299_2",
+                        "tracking": {
+                          "campaign": "betting-integrations",
+                          "tags": {
+                            "league": "chi.1",
+                            "sport": "soccer",
+                            "gameId": 401850710,
+                            "betSide": "draw",
+                            "betType": "straight"
+                          }
+                        }
+                      }
                     }
                   }
                 },
@@ -148144,8 +148392,8 @@
           }
         ],
         "status": {
-          "clock": 4500.0,
-          "displayClock": "75'",
+          "clock": 4860.0,
+          "displayClock": "81'",
           "period": 2,
           "type": {
             "id": "26",
@@ -148153,8 +148401,8 @@
             "state": "in",
             "completed": false,
             "description": "Second Half",
-            "detail": "75'",
-            "shortDetail": "75'"
+            "detail": "81'",
+            "shortDetail": "81'"
           }
         },
         "venue": {
@@ -148226,8 +148474,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 4680.0,
-              "displayClock": "78'",
+              "clock": 5040.0,
+              "displayClock": "84'",
               "period": 2,
               "type": {
                 "id": "26",
@@ -148235,8 +148483,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "Second Half",
-                "detail": "78'",
-                "shortDetail": "78'"
+                "detail": "84'",
+                "shortDetail": "84'"
               }
             },
             "venue": {
@@ -148404,12 +148652,12 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "64.2"
+                    "displayValue": "62.1"
                   },
                   {
                     "name": "shotAssists",
                     "abbreviation": "SHAST",
-                    "displayValue": "7"
+                    "displayValue": "8"
                   },
                   {
                     "name": "shotsOnTarget",
@@ -148424,7 +148672,7 @@
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "7"
+                    "displayValue": "9"
                   }
                 ]
               },
@@ -148574,7 +148822,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "35.8"
+                    "displayValue": "37.9"
                   },
                   {
                     "name": "shotAssists",
@@ -148594,7 +148842,7 @@
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "7"
+                    "displayValue": "8"
                   }
                 ]
               }
@@ -148875,7 +149123,7 @@
                     },
                     "current": {
                       "line": "o0.5",
-                      "odds": "+127",
+                      "odds": "+217",
                       "link": {
                         "rel": [
                           "over",
@@ -148907,7 +149155,7 @@
                     },
                     "current": {
                       "line": "u0.5",
-                      "odds": "-183",
+                      "odds": "-339",
                       "link": {
                         "rel": [
                           "under",
@@ -148943,7 +149191,7 @@
                     },
                     "current": {
                       "line": "+0.5",
-                      "odds": "-475",
+                      "odds": "-800",
                       "link": {
                         "rel": [
                           "homeSpread",
@@ -148975,7 +149223,7 @@
                     },
                     "current": {
                       "line": "-0.5",
-                      "odds": "+275",
+                      "odds": "+390",
                       "link": {
                         "rel": [
                           "awaySpread",
@@ -149008,7 +149256,7 @@
                       "odds": "-140"
                     },
                     "current": {
-                      "odds": "+550",
+                      "odds": "+800",
                       "link": {
                         "rel": [
                           "home",
@@ -149036,7 +149284,7 @@
                       "odds": "+360"
                     },
                     "current": {
-                      "odds": "+310",
+                      "odds": "+450",
                       "link": {
                         "rel": [
                           "away",
@@ -149064,7 +149312,7 @@
                       "odds": "+285"
                     },
                     "current": {
-                      "odds": "-210",
+                      "odds": "-350",
                       "link": {
                         "rel": [
                           "draw",
@@ -149094,8 +149342,8 @@
           }
         ],
         "status": {
-          "clock": 4680.0,
-          "displayClock": "78'",
+          "clock": 5040.0,
+          "displayClock": "84'",
           "period": 2,
           "type": {
             "id": "26",
@@ -149103,8 +149351,8 @@
             "state": "in",
             "completed": false,
             "description": "Second Half",
-            "detail": "78'",
-            "shortDetail": "78'"
+            "detail": "84'",
+            "shortDetail": "84'"
           }
         },
         "venue": {
@@ -149176,8 +149424,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 4680.0,
-              "displayClock": "78'",
+              "clock": 5040.0,
+              "displayClock": "84'",
               "period": 2,
               "type": {
                 "id": "26",
@@ -149185,8 +149433,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "Second Half",
-                "detail": "78'",
-                "shortDetail": "78'"
+                "detail": "84'",
+                "shortDetail": "84'"
               }
             },
             "venue": {
@@ -149339,12 +149587,12 @@
                   {
                     "name": "foulsCommitted",
                     "abbreviation": "FC",
-                    "displayValue": "11"
+                    "displayValue": "12"
                   },
                   {
                     "name": "wonCorners",
                     "abbreviation": "CW",
-                    "displayValue": "2"
+                    "displayValue": "3"
                   },
                   {
                     "name": "goalAssists",
@@ -149354,7 +149602,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "55.8"
+                    "displayValue": "55"
                   },
                   {
                     "name": "shotAssists",
@@ -149386,7 +149634,7 @@
                 "homeAway": "away",
                 "winner": false,
                 "form": "DLLDL",
-                "score": "1",
+                "score": "2",
                 "records": [
                   {
                     "name": "All Splits",
@@ -149514,7 +149762,7 @@
                   {
                     "name": "wonCorners",
                     "abbreviation": "CW",
-                    "displayValue": "2"
+                    "displayValue": "4"
                   },
                   {
                     "name": "goalAssists",
@@ -149524,7 +149772,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "44.2"
+                    "displayValue": "45"
                   },
                   {
                     "name": "shotAssists",
@@ -149534,17 +149782,17 @@
                   {
                     "name": "shotsOnTarget",
                     "abbreviation": "SOG",
-                    "displayValue": "2"
+                    "displayValue": "3"
                   },
                   {
                     "name": "totalGoals",
                     "abbreviation": "G",
-                    "displayValue": "1"
+                    "displayValue": "2"
                   },
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "8"
+                    "displayValue": "9"
                   }
                 ]
               }
@@ -149901,6 +150149,50 @@
                     "position": "RM"
                   }
                 ]
+              },
+              {
+                "type": {
+                  "id": "98",
+                  "text": "Penalty - Scored"
+                },
+                "clock": {
+                  "value": 4898.0,
+                  "displayValue": "82'"
+                },
+                "team": {
+                  "id": "4129"
+                },
+                "scoreValue": 1,
+                "scoringPlay": true,
+                "redCard": false,
+                "yellowCard": false,
+                "penaltyKick": true,
+                "ownGoal": false,
+                "shootout": false,
+                "athletesInvolved": [
+                  {
+                    "id": "288741",
+                    "displayName": "Braian Mart\u00ednez",
+                    "shortName": "B. Mart\u00ednez",
+                    "fullName": "Braian Mart\u00ednez",
+                    "jersey": "29",
+                    "team": {
+                      "id": "4129"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/soccer/player/_/id/288741/braian-martinez",
+                        "isHidden": false
+                      }
+                    ],
+                    "position": "SUB"
+                  }
+                ]
               }
             ],
             "odds": [
@@ -149956,14 +150248,14 @@
                       "odds": "+125"
                     },
                     "current": {
-                      "line": "o1.5",
-                      "odds": "-138",
+                      "line": "o2.5",
+                      "odds": "+140",
                       "link": {
                         "rel": [
                           "over",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0OU87489330O150_1",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0OU87489330O250_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -149972,7 +150264,7 @@
                             "gameId": 401850713,
                             "betSide": "over",
                             "betType": "straight",
-                            "betDetails": "Over:1.5"
+                            "betDetails": "Over:2.5"
                           }
                         }
                       }
@@ -149988,14 +150280,14 @@
                       "odds": "-170"
                     },
                     "current": {
-                      "line": "u1.5",
-                      "odds": "-103",
+                      "line": "u2.5",
+                      "odds": "-204",
                       "link": {
                         "rel": [
                           "under",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0OU87489330U150_3",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0OU87489330U250_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -150004,7 +150296,7 @@
                             "gameId": 401850713,
                             "betSide": "under",
                             "betType": "straight",
-                            "betDetails": "Under:1.5"
+                            "betDetails": "Under:2.5"
                           }
                         }
                       }
@@ -150024,14 +150316,14 @@
                       "odds": "+135"
                     },
                     "current": {
-                      "line": "+1.5",
-                      "odds": "-270",
+                      "line": "+2.5",
+                      "odds": "-475",
                       "link": {
                         "rel": [
                           "homeSpread",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0HC87489331P150_1",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0HC87489331P250_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -150040,7 +150332,7 @@
                             "gameId": 401850713,
                             "betSide": "home",
                             "betType": "straight",
-                            "betDetails": "Spread:PAL+1.5"
+                            "betDetails": "Spread:PAL+2.5"
                           }
                         }
                       }
@@ -150056,14 +150348,14 @@
                       "odds": "-185"
                     },
                     "current": {
-                      "line": "-1.5",
-                      "odds": "+180",
+                      "line": "-2.5",
+                      "odds": "+285",
                       "link": {
                         "rel": [
                           "awaySpread",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0HC87489331N150_3",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0HC87489331N250_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -150072,7 +150364,7 @@
                             "gameId": 401850713,
                             "betSide": "away",
                             "betType": "straight",
-                            "betDetails": "Spread:EVE-1.5"
+                            "betDetails": "Spread:EVE-2.5"
                           }
                         }
                       }
@@ -150090,7 +150382,7 @@
                       "odds": "+140"
                     },
                     "current": {
-                      "odds": "+4000",
+                      "odds": "+20000",
                       "link": {
                         "rel": [
                           "home",
@@ -150118,13 +150410,12 @@
                       "odds": "+160"
                     },
                     "current": {
-                      "odds": "-700",
+                      "odds": "OFF",
                       "link": {
                         "rel": [
                           "away",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116475%3Foutcomes%3D0ML87489322_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -150146,7 +150437,7 @@
                       "odds": "+290"
                     },
                     "current": {
-                      "odds": "+500",
+                      "odds": "+3500",
                       "link": {
                         "rel": [
                           "draw",
@@ -150176,8 +150467,8 @@
           }
         ],
         "status": {
-          "clock": 4680.0,
-          "displayClock": "78'",
+          "clock": 5040.0,
+          "displayClock": "84'",
           "period": 2,
           "type": {
             "id": "26",
@@ -150185,8 +150476,8 @@
             "state": "in",
             "completed": false,
             "description": "Second Half",
-            "detail": "78'",
-            "shortDetail": "78'"
+            "detail": "84'",
+            "shortDetail": "84'"
           }
         },
         "venue": {
@@ -151569,7 +151860,7 @@
                     },
                     "close": {
                       "line": "-0.5",
-                      "odds": "+130",
+                      "odds": "+135",
                       "link": {
                         "rel": [
                           "homeSpread",
@@ -151597,7 +151888,7 @@
                     },
                     "close": {
                       "line": "+0.5",
-                      "odds": "-185",
+                      "odds": "-190",
                       "link": {
                         "rel": [
                           "awaySpread",
@@ -151760,8 +152051,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 4740.0,
-              "displayClock": "79'",
+              "clock": 5100.0,
+              "displayClock": "85'",
               "period": 2,
               "type": {
                 "id": "26",
@@ -151769,8 +152060,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "Second Half",
-                "detail": "79'",
-                "shortDetail": "79'"
+                "detail": "85'",
+                "shortDetail": "85'"
               }
             },
             "venue": {
@@ -151938,7 +152229,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "48.3"
+                    "displayValue": "49.7"
                   },
                   {
                     "name": "shotAssists",
@@ -152093,7 +152384,7 @@
                   {
                     "name": "foulsCommitted",
                     "abbreviation": "FC",
-                    "displayValue": "10"
+                    "displayValue": "11"
                   },
                   {
                     "name": "wonCorners",
@@ -152108,7 +152399,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "51.7"
+                    "displayValue": "50.3"
                   },
                   {
                     "name": "shotAssists",
@@ -152128,7 +152419,7 @@
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "12"
+                    "displayValue": "14"
                   }
                 ]
               }
@@ -152277,7 +152568,7 @@
                     },
                     "current": {
                       "line": "o1.5",
-                      "odds": "-119",
+                      "odds": "+163",
                       "link": {
                         "rel": [
                           "over",
@@ -152309,7 +152600,7 @@
                     },
                     "current": {
                       "line": "u1.5",
-                      "odds": "-120",
+                      "odds": "-242",
                       "link": {
                         "rel": [
                           "under",
@@ -152408,7 +152699,7 @@
                       "odds": "+160"
                     },
                     "current": {
-                      "odds": "+2200",
+                      "odds": "+4000",
                       "link": {
                         "rel": [
                           "home",
@@ -152436,7 +152727,7 @@
                       "odds": "+155"
                     },
                     "current": {
-                      "odds": "-475",
+                      "odds": "-800",
                       "link": {
                         "rel": [
                           "away",
@@ -152464,7 +152755,7 @@
                       "odds": "+225"
                     },
                     "current": {
-                      "odds": "+380",
+                      "odds": "+500",
                       "link": {
                         "rel": [
                           "draw",
@@ -152494,8 +152785,8 @@
           }
         ],
         "status": {
-          "clock": 4740.0,
-          "displayClock": "79'",
+          "clock": 5100.0,
+          "displayClock": "85'",
           "period": 2,
           "type": {
             "id": "26",
@@ -152503,8 +152794,8 @@
             "state": "in",
             "completed": false,
             "description": "Second Half",
-            "detail": "79'",
-            "shortDetail": "79'"
+            "detail": "85'",
+            "shortDetail": "85'"
           }
         },
         "venue": {
@@ -152576,8 +152867,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 4680.0,
-              "displayClock": "78'",
+              "clock": 5100.0,
+              "displayClock": "85'",
               "period": 2,
               "type": {
                 "id": "26",
@@ -152585,8 +152876,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "Second Half",
-                "detail": "78'",
-                "shortDetail": "78'"
+                "detail": "85'",
+                "shortDetail": "85'"
               }
             },
             "venue": {
@@ -152754,7 +153045,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "40.5"
+                    "displayValue": "40.6"
                   },
                   {
                     "name": "shotAssists",
@@ -152909,7 +153200,7 @@
                   {
                     "name": "foulsCommitted",
                     "abbreviation": "FC",
-                    "displayValue": "8"
+                    "displayValue": "10"
                   },
                   {
                     "name": "wonCorners",
@@ -152924,7 +153215,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "59.5"
+                    "displayValue": "59.4"
                   },
                   {
                     "name": "shotAssists",
@@ -152944,7 +153235,7 @@
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "7"
+                    "displayValue": "8"
                   }
                 ]
               }
@@ -153269,7 +153560,7 @@
                     },
                     "current": {
                       "line": "o2.5",
-                      "odds": "+116",
+                      "odds": "+192",
                       "link": {
                         "rel": [
                           "over",
@@ -153301,7 +153592,7 @@
                     },
                     "current": {
                       "line": "u2.5",
-                      "odds": "-167",
+                      "odds": "-291",
                       "link": {
                         "rel": [
                           "under",
@@ -153400,7 +153691,7 @@
                       "odds": "+215"
                     },
                     "current": {
-                      "odds": "+425",
+                      "odds": "+550",
                       "link": {
                         "rel": [
                           "home",
@@ -153428,7 +153719,7 @@
                       "odds": "+125"
                     },
                     "current": {
-                      "odds": "+350",
+                      "odds": "+475",
                       "link": {
                         "rel": [
                           "away",
@@ -153456,7 +153747,7 @@
                       "odds": "+215"
                     },
                     "current": {
-                      "odds": "-200",
+                      "odds": "-310",
                       "link": {
                         "rel": [
                           "draw",
@@ -153486,8 +153777,8 @@
           }
         ],
         "status": {
-          "clock": 4680.0,
-          "displayClock": "78'",
+          "clock": 5100.0,
+          "displayClock": "85'",
           "period": 2,
           "type": {
             "id": "26",
@@ -153495,8 +153786,8 @@
             "state": "in",
             "completed": false,
             "description": "Second Half",
-            "detail": "78'",
-            "shortDetail": "78'"
+            "detail": "85'",
+            "shortDetail": "85'"
           }
         },
         "venue": {
@@ -154525,17 +154816,17 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 2700.0,
-              "displayClock": "45'+2'",
-              "period": 1,
+              "clock": 2880.0,
+              "displayClock": "48'",
+              "period": 2,
               "type": {
-                "id": "23",
-                "name": "STATUS_HALFTIME",
+                "id": "26",
+                "name": "STATUS_SECOND_HALF",
                 "state": "in",
                 "completed": false,
-                "description": "Halftime",
-                "detail": "HT",
-                "shortDetail": "HT"
+                "description": "Second Half",
+                "detail": "48'",
+                "shortDetail": "48'"
               }
             },
             "venue": {
@@ -154693,7 +154984,7 @@
                   {
                     "name": "foulsCommitted",
                     "abbreviation": "FC",
-                    "displayValue": "6"
+                    "displayValue": "7"
                   },
                   {
                     "name": "wonCorners",
@@ -154708,7 +154999,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "36.7"
+                    "displayValue": "36.5"
                   },
                   {
                     "name": "shotAssists",
@@ -154875,7 +155166,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "63.3"
+                    "displayValue": "63.5"
                   },
                   {
                     "name": "shotAssists",
@@ -154900,7 +155191,52 @@
                 ]
               }
             ],
-            "details": [],
+            "details": [
+              {
+                "type": {
+                  "id": "94",
+                  "text": "Yellow Card"
+                },
+                "clock": {
+                  "value": 2782.0,
+                  "displayValue": "47'"
+                },
+                "team": {
+                  "id": "6017"
+                },
+                "scoreValue": 0,
+                "scoringPlay": false,
+                "redCard": false,
+                "yellowCard": true,
+                "penaltyKick": false,
+                "ownGoal": false,
+                "shootout": false,
+                "athletesInvolved": [
+                  {
+                    "id": "366818",
+                    "displayName": "Luis Aldair Arroyo Cabeza",
+                    "shortName": "L. Arroyo Cabeza",
+                    "fullName": "Luis Aldair Arroyo Cabeza",
+                    "jersey": "29",
+                    "team": {
+                      "id": "6017"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/soccer/player/_/id/366818/luis-aldair-arroyo-cabeza",
+                        "isHidden": false
+                      }
+                    ],
+                    "position": "CF-R"
+                  }
+                ]
+              }
+            ],
             "odds": [
               {
                 "overUnder": 2.5,
@@ -154955,7 +155291,7 @@
                     },
                     "current": {
                       "line": "o1.5",
-                      "odds": "+163",
+                      "odds": "+174",
                       "link": {
                         "rel": [
                           "over",
@@ -154987,7 +155323,7 @@
                     },
                     "current": {
                       "line": "u1.5",
-                      "odds": "-241",
+                      "odds": "-261",
                       "link": {
                         "rel": [
                           "under",
@@ -155055,7 +155391,7 @@
                     },
                     "current": {
                       "line": "+0.5",
-                      "odds": "-245",
+                      "odds": "-250",
                       "link": {
                         "rel": [
                           "awaySpread",
@@ -155116,7 +155452,7 @@
                       "odds": "+245"
                     },
                     "current": {
-                      "odds": "+265",
+                      "odds": "+270",
                       "link": {
                         "rel": [
                           "away",
@@ -155144,7 +155480,7 @@
                       "odds": "+230"
                     },
                     "current": {
-                      "odds": "+125",
+                      "odds": "+120",
                       "link": {
                         "rel": [
                           "draw",
@@ -155174,17 +155510,17 @@
           }
         ],
         "status": {
-          "clock": 2700.0,
-          "displayClock": "45'+2'",
-          "period": 1,
+          "clock": 2880.0,
+          "displayClock": "48'",
+          "period": 2,
           "type": {
-            "id": "23",
-            "name": "STATUS_HALFTIME",
+            "id": "26",
+            "name": "STATUS_SECOND_HALF",
             "state": "in",
             "completed": false,
-            "description": "Halftime",
-            "detail": "HT",
-            "shortDetail": "HT"
+            "description": "Second Half",
+            "detail": "48'",
+            "shortDetail": "48'"
           }
         },
         "venue": {
@@ -155256,17 +155592,17 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 2700.0,
-              "displayClock": "45'+10'",
-              "period": 1,
+              "clock": 2820.0,
+              "displayClock": "47'",
+              "period": 2,
               "type": {
-                "id": "23",
-                "name": "STATUS_HALFTIME",
+                "id": "26",
+                "name": "STATUS_SECOND_HALF",
                 "state": "in",
                 "completed": false,
-                "description": "Halftime",
-                "detail": "HT",
-                "shortDetail": "HT"
+                "description": "Second Half",
+                "detail": "47'",
+                "shortDetail": "47'"
               }
             },
             "venue": {
@@ -155439,7 +155775,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "54.1"
+                    "displayValue": "53.3"
                   },
                   {
                     "name": "shotAssists",
@@ -155609,7 +155945,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "45.9"
+                    "displayValue": "46.7"
                   },
                   {
                     "name": "shotAssists",
@@ -156000,7 +156336,7 @@
                     },
                     "current": {
                       "line": "o2.5",
-                      "odds": "-123",
+                      "odds": "-113",
                       "link": {
                         "rel": [
                           "over",
@@ -156031,14 +156367,13 @@
                       "odds": "-120"
                     },
                     "current": {
-                      "line": "u2.5",
-                      "odds": "-116",
+                      "line": "OFF",
+                      "odds": "OFF",
                       "link": {
                         "rel": [
                           "under",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35141260%3Foutcomes%3D0OU87553864U250_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -156047,7 +156382,7 @@
                             "gameId": 401921316,
                             "betSide": "under",
                             "betType": "straight",
-                            "betDetails": "Under:2.5"
+                            "betDetails": "Under:null"
                           }
                         }
                       }
@@ -156100,7 +156435,7 @@
                     },
                     "current": {
                       "line": "-0.5",
-                      "odds": "-220",
+                      "odds": "-210",
                       "link": {
                         "rel": [
                           "awaySpread",
@@ -156161,7 +156496,7 @@
                       "odds": "+165"
                     },
                     "current": {
-                      "odds": "-205",
+                      "odds": "-200",
                       "link": {
                         "rel": [
                           "away",
@@ -156189,7 +156524,7 @@
                       "odds": "+235"
                     },
                     "current": {
-                      "odds": "+270",
+                      "odds": "+265",
                       "link": {
                         "rel": [
                           "draw",
@@ -156219,17 +156554,17 @@
           }
         ],
         "status": {
-          "clock": 2700.0,
-          "displayClock": "45'+10'",
-          "period": 1,
+          "clock": 2820.0,
+          "displayClock": "47'",
+          "period": 2,
           "type": {
-            "id": "23",
-            "name": "STATUS_HALFTIME",
+            "id": "26",
+            "name": "STATUS_SECOND_HALF",
             "state": "in",
             "completed": false,
-            "description": "Halftime",
-            "detail": "HT",
-            "shortDetail": "HT"
+            "description": "Second Half",
+            "detail": "47'",
+            "shortDetail": "47'"
           }
         },
         "venue": {
@@ -156301,8 +156636,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 2280.0,
-              "displayClock": "38'",
+              "clock": 2640.0,
+              "displayClock": "44'",
               "period": 1,
               "type": {
                 "id": "25",
@@ -156310,8 +156645,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "First Half",
-                "detail": "38'",
-                "shortDetail": "38'"
+                "detail": "44'",
+                "shortDetail": "44'"
               }
             },
             "venue": {
@@ -156483,7 +156818,7 @@
                   {
                     "name": "foulsCommitted",
                     "abbreviation": "FC",
-                    "displayValue": "9"
+                    "displayValue": "10"
                   },
                   {
                     "name": "wonCorners",
@@ -156498,7 +156833,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "56.9"
+                    "displayValue": "58.5"
                   },
                   {
                     "name": "shotAssists",
@@ -156530,7 +156865,7 @@
                 "homeAway": "away",
                 "winner": false,
                 "form": "LDDWD",
-                "score": "0",
+                "score": "1",
                 "team": {
                   "id": "6037",
                   "uid": "s:600~t:6037",
@@ -156655,12 +156990,12 @@
                   {
                     "name": "goalAssists",
                     "abbreviation": "A",
-                    "displayValue": "0"
+                    "displayValue": "1"
                   },
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "43.1"
+                    "displayValue": "41.5"
                   },
                   {
                     "name": "shotAssists",
@@ -156670,22 +157005,67 @@
                   {
                     "name": "shotsOnTarget",
                     "abbreviation": "SOG",
-                    "displayValue": "0"
+                    "displayValue": "2"
                   },
                   {
                     "name": "totalGoals",
                     "abbreviation": "G",
-                    "displayValue": "0"
+                    "displayValue": "1"
                   },
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "3"
+                    "displayValue": "5"
                   }
                 ]
               }
             ],
-            "details": [],
+            "details": [
+              {
+                "type": {
+                  "id": "70",
+                  "text": "Goal"
+                },
+                "clock": {
+                  "value": 2279.0,
+                  "displayValue": "38'"
+                },
+                "team": {
+                  "id": "6037"
+                },
+                "scoreValue": 1,
+                "scoringPlay": true,
+                "redCard": false,
+                "yellowCard": false,
+                "penaltyKick": false,
+                "ownGoal": false,
+                "shootout": false,
+                "athletesInvolved": [
+                  {
+                    "id": "302048",
+                    "displayName": "Ezequiel Neira",
+                    "shortName": "E. Neira",
+                    "fullName": "Ezequiel Neira",
+                    "jersey": "32",
+                    "team": {
+                      "id": "6037"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/soccer/player/_/id/302048/ezequiel-neira",
+                        "isHidden": false
+                      }
+                    ],
+                    "position": "CD-R"
+                  }
+                ]
+              }
+            ],
             "odds": [
               {
                 "overUnder": 2.5,
@@ -156739,14 +157119,14 @@
                       "odds": "+100"
                     },
                     "current": {
-                      "line": "o1.5",
-                      "odds": "-107",
+                      "line": "o2.5",
+                      "odds": "+104",
                       "link": {
                         "rel": [
                           "over",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35143539%3Foutcomes%3D0OU87559006O150_1",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35143539%3Foutcomes%3D0OU87559006O250_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -156755,7 +157135,7 @@
                             "gameId": 401937653,
                             "betSide": "over",
                             "betType": "straight",
-                            "betDetails": "Over:1.5"
+                            "betDetails": "Over:2.5"
                           }
                         }
                       }
@@ -156771,14 +157151,14 @@
                       "odds": "-140"
                     },
                     "current": {
-                      "line": "u1.5",
-                      "odds": "-140",
+                      "line": "u2.5",
+                      "odds": "-156",
                       "link": {
                         "rel": [
                           "under",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35143539%3Foutcomes%3D0OU87559006U150_3",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35143539%3Foutcomes%3D0OU87559006U250_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -156787,7 +157167,7 @@
                             "gameId": 401937653,
                             "betSide": "under",
                             "betType": "straight",
-                            "betDetails": "Under:1.5"
+                            "betDetails": "Under:2.5"
                           }
                         }
                       }
@@ -156871,7 +157251,7 @@
                       "odds": "+125"
                     },
                     "current": {
-                      "odds": "+155",
+                      "odds": "+550",
                       "link": {
                         "rel": [
                           "home",
@@ -156899,7 +157279,7 @@
                       "odds": "+245"
                     },
                     "current": {
-                      "odds": "+260",
+                      "odds": "-170",
                       "link": {
                         "rel": [
                           "away",
@@ -156927,7 +157307,7 @@
                       "odds": "+190"
                     },
                     "current": {
-                      "odds": "+130",
+                      "odds": "+205",
                       "link": {
                         "rel": [
                           "draw",
@@ -156957,8 +157337,8 @@
           }
         ],
         "status": {
-          "clock": 2280.0,
-          "displayClock": "38'",
+          "clock": 2640.0,
+          "displayClock": "44'",
           "period": 1,
           "type": {
             "id": "25",
@@ -156966,8 +157346,8 @@
             "state": "in",
             "completed": false,
             "description": "First Half",
-            "detail": "38'",
-            "shortDetail": "38'"
+            "detail": "44'",
+            "shortDetail": "44'"
           }
         },
         "venue": {
@@ -161475,7 +161855,7 @@
                   "priority": 1
                 },
                 "drawOdds": {
-                  "moneyLine": 310,
+                  "moneyLine": 300,
                   "link": {
                     "language": "en-US",
                     "rel": [
@@ -161530,7 +161910,7 @@
                     },
                     "close": {
                       "line": "u2.5",
-                      "odds": "+115",
+                      "odds": "+110",
                       "link": {
                         "rel": [
                           "under",
@@ -161618,7 +161998,7 @@
                       "odds": "-205"
                     },
                     "close": {
-                      "odds": "-200",
+                      "odds": "-185",
                       "link": {
                         "rel": [
                           "home",
@@ -161643,7 +162023,7 @@
                       "odds": "+475"
                     },
                     "close": {
-                      "odds": "+475",
+                      "odds": "+450",
                       "link": {
                         "rel": [
                           "away",
@@ -161668,7 +162048,7 @@
                       "odds": "+300"
                     },
                     "close": {
-                      "odds": "+310",
+                      "odds": "+300",
                       "link": {
                         "rel": [
                           "draw",
@@ -161689,7 +162069,7 @@
                     }
                   }
                 },
-                "details": "MOT -200"
+                "details": "MOT -185"
               }
             ],
             "wasSuspended": false,
@@ -161751,8 +162131,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 4260.0,
-              "displayClock": "71'",
+              "clock": 4680.0,
+              "displayClock": "78'",
               "period": 2,
               "type": {
                 "id": "26",
@@ -161760,8 +162140,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "Second Half",
-                "detail": "71'",
-                "shortDetail": "71'"
+                "detail": "78'",
+                "shortDetail": "78'"
               }
             },
             "venue": {
@@ -162146,7 +162526,7 @@
                     },
                     "current": {
                       "line": "o1.5",
-                      "odds": "-106",
+                      "odds": "+135",
                       "link": {
                         "rel": [
                           "over",
@@ -162178,7 +162558,7 @@
                     },
                     "current": {
                       "line": "u1.5",
-                      "odds": "-141",
+                      "odds": "-207",
                       "link": {
                         "rel": [
                           "under",
@@ -162277,7 +162657,7 @@
                       "odds": "-260"
                     },
                     "current": {
-                      "odds": "-425",
+                      "odds": "-525",
                       "link": {
                         "rel": [
                           "home",
@@ -162305,7 +162685,7 @@
                       "odds": "+700"
                     },
                     "current": {
-                      "odds": "+1500",
+                      "odds": "+2000",
                       "link": {
                         "rel": [
                           "away",
@@ -162333,7 +162713,7 @@
                       "odds": "+330"
                     },
                     "current": {
-                      "odds": "+330",
+                      "odds": "+360",
                       "link": {
                         "rel": [
                           "draw",
@@ -162363,8 +162743,8 @@
           }
         ],
         "status": {
-          "clock": 4260.0,
-          "displayClock": "71'",
+          "clock": 4680.0,
+          "displayClock": "78'",
           "period": 2,
           "type": {
             "id": "26",
@@ -162372,8 +162752,8 @@
             "state": "in",
             "completed": false,
             "description": "Second Half",
-            "detail": "71'",
-            "shortDetail": "71'"
+            "detail": "78'",
+            "shortDetail": "78'"
           }
         },
         "venue": {
@@ -163229,7 +163609,7 @@
                       "odds": "-110"
                     },
                     "close": {
-                      "odds": "-130",
+                      "odds": "-135",
                       "link": {
                         "rel": [
                           "home",
@@ -163254,7 +163634,7 @@
                       "odds": "+270"
                     },
                     "close": {
-                      "odds": "+330",
+                      "odds": "+340",
                       "link": {
                         "rel": [
                           "away",
@@ -163300,7 +163680,7 @@
                     }
                   }
                 },
-                "details": "FAS -130"
+                "details": "FAS -135"
               }
             ],
             "wasSuspended": false,
@@ -173681,8 +174061,8 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 1738.0,
-              "displayClock": "29'",
+              "clock": 2127.0,
+              "displayClock": "36'",
               "period": 1,
               "type": {
                 "id": "25",
@@ -173690,8 +174070,8 @@
                 "state": "in",
                 "completed": false,
                 "description": "First Half",
-                "detail": "29'",
-                "shortDetail": "29'"
+                "detail": "36'",
+                "shortDetail": "36'"
               }
             },
             "venue": {
@@ -173912,8 +174292,8 @@
           }
         ],
         "status": {
-          "clock": 1738.0,
-          "displayClock": "29'",
+          "clock": 2127.0,
+          "displayClock": "36'",
           "period": 1,
           "type": {
             "id": "25",
@@ -173921,8 +174301,8 @@
             "state": "in",
             "completed": false,
             "description": "First Half",
-            "detail": "29'",
-            "shortDetail": "29'"
+            "detail": "36'",
+            "shortDetail": "36'"
           }
         },
         "venue": {
