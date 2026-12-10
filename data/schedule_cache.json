@@ -37127,7 +37127,7 @@
   },
   "20261210": {
     "is_locked": false,
-    "last_fetched": 1796943312.2888381,
+    "last_fetched": 1796944196.4644036,
     "raw_events": [
       {
         "id": "401915511",
@@ -46506,7 +46506,7 @@
                   "text": "Goal"
                 },
                 "clock": {
-                  "value": 3266.0,
+                  "value": 3265.0,
                   "displayValue": "55'"
                 },
                 "team": {
@@ -70129,7 +70129,7 @@
             "startDate": "2026-12-10T15:00Z",
             "attendance": 0,
             "timeValid": true,
-            "recent": true,
+            "recent": false,
             "status": {
               "clock": 5400.0,
               "displayClock": "90'",
@@ -71489,13 +71489,13 @@
               "displayClock": "90'+3'",
               "period": 2,
               "type": {
-                "id": "26",
-                "name": "STATUS_SECOND_HALF",
-                "state": "in",
-                "completed": false,
-                "description": "Second Half",
-                "detail": "90'+3'",
-                "shortDetail": "90'+3'"
+                "id": "28",
+                "name": "STATUS_FULL_TIME",
+                "state": "post",
+                "completed": true,
+                "description": "Full Time",
+                "detail": "FT",
+                "shortDetail": "FT"
               }
             },
             "venue": {
@@ -71520,7 +71520,7 @@
                 {
                   "id": "2688",
                   "uid": "s:600~t:2688",
-                  "winner": false,
+                  "winner": true,
                   "aggregateScore": 8.0
                 },
                 {
@@ -71530,15 +71530,15 @@
                   "aggregateScore": 2.0
                 }
               ],
-              "completed": false,
+              "completed": true,
               "title": "Semifinals",
               "totalCompetitions": 2
             },
-            "altGameNote": "Copa Chile, Semifinals - 2nd Leg",
+            "altGameNote": "Copa Chile, Semifinals",
             "notes": [
               {
-                "text": "2nd Leg - Colo Colo lead 8-2 on aggregate",
-                "headline": "2nd Leg - Colo Colo lead 8-2 on aggregate",
+                "text": "2nd Leg - Colo Colo advance 8-2 on aggregate",
+                "headline": "2nd Leg - Colo Colo advance 8-2 on aggregate",
                 "type": "event"
               }
             ],
@@ -71552,8 +71552,9 @@
                 "type": "team",
                 "order": 0,
                 "homeAway": "home",
-                "winner": false,
-                "form": "LWDWW",
+                "winner": true,
+                "advance": true,
+                "form": "WLWDW",
                 "score": "3",
                 "aggregateScore": 8.0,
                 "team": {
@@ -71695,7 +71696,7 @@
                   {
                     "name": "shotsOnTarget",
                     "abbreviation": "SOG",
-                    "displayValue": "10"
+                    "displayValue": "11"
                   },
                   {
                     "name": "totalGoals",
@@ -71705,7 +71706,7 @@
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "22"
+                    "displayValue": "23"
                   }
                 ]
               },
@@ -71716,7 +71717,8 @@
                 "order": 1,
                 "homeAway": "away",
                 "winner": false,
-                "form": "WLDLL",
+                "advance": false,
+                "form": "LWLDL",
                 "score": "0",
                 "aggregateScore": 2.0,
                 "team": {
@@ -72160,245 +72162,7 @@
               }
             ],
             "odds": [
-              {
-                "overUnder": 2.5,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "game",
-                    "desktop",
-                    "bets"
-                  ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35169481",
-                  "text": "Game",
-                  "shortText": "Game",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
-                },
-                "provider": {
-                  "id": "100",
-                  "name": "DraftKings",
-                  "priority": 1
-                },
-                "drawOdds": {
-                  "moneyLine": 310,
-                  "link": {
-                    "language": "en-US",
-                    "rel": [
-                      "draw",
-                      "desktop",
-                      "bets",
-                      "draftkings"
-                    ],
-                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35169481%3Foutcomes%3D0ML87623162_2",
-                    "text": "Draw Bet",
-                    "shortText": "Draw Bet",
-                    "isExternal": true,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                },
-                "total": {
-                  "displayName": "Total",
-                  "shortDisplayName": "Total",
-                  "over": {
-                    "open": {
-                      "line": "o3.5",
-                      "odds": "+120"
-                    },
-                    "close": {
-                      "line": "o2.5",
-                      "odds": "-155"
-                    },
-                    "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "over",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936533,
-                            "betSide": "over",
-                            "betType": "straight",
-                            "betDetails": "Over:null"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "under": {
-                    "open": {
-                      "line": "u3.5",
-                      "odds": "-175"
-                    },
-                    "close": {
-                      "line": "u2.5",
-                      "odds": "+120"
-                    },
-                    "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "under",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936533,
-                            "betSide": "under",
-                            "betType": "straight",
-                            "betDetails": "Under:null"
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "pointSpread": {
-                  "displayName": "Spread",
-                  "shortDisplayName": "Spread",
-                  "home": {
-                    "open": {
-                      "line": "-1.5",
-                      "odds": "+100"
-                    },
-                    "close": {
-                      "line": "-0.5",
-                      "odds": "-195"
-                    },
-                    "current": {
-                      "line": "-3.5",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "homeSpread",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936533,
-                            "betSide": "home",
-                            "betType": "straight",
-                            "betDetails": "Spread:COL-3.5"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "away": {
-                    "open": {
-                      "line": "+1.5",
-                      "odds": "-150"
-                    },
-                    "close": {
-                      "line": "+0.5",
-                      "odds": "+135"
-                    },
-                    "current": {
-                      "line": "+3.5",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "awaySpread",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936533,
-                            "betSide": "away",
-                            "betType": "straight",
-                            "betDetails": "Spread:OHI+3.5"
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "moneyline": {
-                  "displayName": "Moneyline",
-                  "shortDisplayName": "ML",
-                  "home": {
-                    "open": {
-                      "odds": "-230"
-                    },
-                    "close": {
-                      "odds": "-180"
-                    },
-                    "current": {
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "home",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936533,
-                            "betSide": "home",
-                            "betType": "straight"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "away": {
-                    "open": {
-                      "odds": "+500"
-                    },
-                    "close": {
-                      "odds": "+475"
-                    },
-                    "current": {
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "away",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936533,
-                            "betSide": "away",
-                            "betType": "straight"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "draw": {
-                    "open": {
-                      "odds": "+370"
-                    },
-                    "close": {
-                      "odds": "+310"
-                    }
-                  }
-                },
-                "details": "COL -180"
-              }
+              null
             ],
             "wasSuspended": false,
             "playByPlayAvailable": true,
@@ -72410,13 +72174,13 @@
           "displayClock": "90'+3'",
           "period": 2,
           "type": {
-            "id": "26",
-            "name": "STATUS_SECOND_HALF",
-            "state": "in",
-            "completed": false,
-            "description": "Second Half",
-            "detail": "90'+3'",
-            "shortDetail": "90'+3'"
+            "id": "28",
+            "name": "STATUS_FULL_TIME",
+            "state": "post",
+            "completed": true,
+            "description": "Full Time",
+            "detail": "FT",
+            "shortDetail": "FT"
           }
         },
         "venue": {
@@ -72426,13 +72190,13 @@
           {
             "language": "en-US",
             "rel": [
-              "live",
+              "summary",
               "desktop",
               "event"
             ],
-            "href": "https://www.espn.com/soccer/match/_/gameId/401936533",
-            "text": "Gamecast",
-            "shortText": "Live",
+            "href": "https://www.espn.com/soccer/match/_/gameId/401936533/ohiggins-colo-colo",
+            "text": "Summary",
+            "shortText": "Summary",
             "isExternal": false,
             "isPremium": false,
             "isHidden": false
@@ -72489,16 +72253,16 @@
             "recent": true,
             "status": {
               "clock": 5400.0,
-              "displayClock": "90'+5'",
+              "displayClock": "90'+6'",
               "period": 2,
               "type": {
-                "id": "26",
-                "name": "STATUS_SECOND_HALF",
-                "state": "in",
-                "completed": false,
-                "description": "Second Half",
-                "detail": "90'+5'",
-                "shortDetail": "90'+5'"
+                "id": "28",
+                "name": "STATUS_FULL_TIME",
+                "state": "post",
+                "completed": true,
+                "description": "Full Time",
+                "detail": "FT",
+                "shortDetail": "FT"
               }
             },
             "venue": {
@@ -72523,7 +72287,7 @@
                 {
                   "id": "4139",
                   "uid": "s:600~t:4139",
-                  "winner": false,
+                  "winner": true,
                   "aggregateScore": 5.0
                 },
                 {
@@ -72533,15 +72297,15 @@
                   "aggregateScore": 0.0
                 }
               ],
-              "completed": false,
+              "completed": true,
               "title": "Semifinals",
               "totalCompetitions": 2
             },
-            "altGameNote": "Copa Chile, Semifinals - 2nd Leg",
+            "altGameNote": "Copa Chile, Semifinals",
             "notes": [
               {
-                "text": "2nd Leg - Universidad de Chile lead 5-0 on aggregate",
-                "headline": "2nd Leg - Universidad de Chile lead 5-0 on aggregate",
+                "text": "2nd Leg - Universidad de Chile advance 5-0 on aggregate",
+                "headline": "2nd Leg - Universidad de Chile advance 5-0 on aggregate",
                 "type": "event"
               }
             ],
@@ -72555,8 +72319,9 @@
                 "type": "team",
                 "order": 0,
                 "homeAway": "home",
-                "winner": false,
-                "form": "LWWWW",
+                "winner": true,
+                "advance": true,
+                "form": "WLWWW",
                 "score": "3",
                 "aggregateScore": 5.0,
                 "team": {
@@ -72688,7 +72453,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "58.8"
+                    "displayValue": "58.6"
                   },
                   {
                     "name": "shotAssists",
@@ -72698,7 +72463,7 @@
                   {
                     "name": "shotsOnTarget",
                     "abbreviation": "SOG",
-                    "displayValue": "5"
+                    "displayValue": "6"
                   },
                   {
                     "name": "totalGoals",
@@ -72708,7 +72473,7 @@
                   {
                     "name": "totalShots",
                     "abbreviation": "SHOT",
-                    "displayValue": "12"
+                    "displayValue": "13"
                   }
                 ]
               },
@@ -72719,7 +72484,8 @@
                 "order": 1,
                 "homeAway": "away",
                 "winner": false,
-                "form": "LLWDW",
+                "advance": false,
+                "form": "LLLWD",
                 "score": "0",
                 "aggregateScore": 0.0,
                 "team": {
@@ -72851,7 +72617,7 @@
                   {
                     "name": "possessionPct",
                     "abbreviation": "PP",
-                    "displayValue": "41.2"
+                    "displayValue": "41.4"
                   },
                   {
                     "name": "shotAssists",
@@ -73319,245 +73085,7 @@
               }
             ],
             "odds": [
-              {
-                "overUnder": 2.5,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "game",
-                    "desktop",
-                    "bets"
-                  ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35169480",
-                  "text": "Game",
-                  "shortText": "Game",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
-                },
-                "provider": {
-                  "id": "100",
-                  "name": "DraftKings",
-                  "priority": 1
-                },
-                "drawOdds": {
-                  "moneyLine": 245,
-                  "link": {
-                    "language": "en-US",
-                    "rel": [
-                      "draw",
-                      "desktop",
-                      "bets",
-                      "draftkings"
-                    ],
-                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35169480%3Foutcomes%3D0ML87623159_2",
-                    "text": "Draw Bet",
-                    "shortText": "Draw Bet",
-                    "isExternal": true,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                },
-                "total": {
-                  "displayName": "Total",
-                  "shortDisplayName": "Total",
-                  "over": {
-                    "open": {
-                      "line": "o2.5",
-                      "odds": "-130"
-                    },
-                    "close": {
-                      "line": "o2.5",
-                      "odds": "-105"
-                    },
-                    "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "over",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936513,
-                            "betSide": "over",
-                            "betType": "straight",
-                            "betDetails": "Over:null"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "under": {
-                    "open": {
-                      "line": "u2.5",
-                      "odds": "-110"
-                    },
-                    "close": {
-                      "line": "u2.5",
-                      "odds": "-130"
-                    },
-                    "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "under",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936513,
-                            "betSide": "under",
-                            "betType": "straight",
-                            "betDetails": "Under:null"
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "pointSpread": {
-                  "displayName": "Spread",
-                  "shortDisplayName": "Spread",
-                  "home": {
-                    "open": {
-                      "line": "-0.5",
-                      "odds": "-160"
-                    },
-                    "close": {
-                      "line": "-0.5",
-                      "odds": "-120"
-                    },
-                    "current": {
-                      "line": "-2.5",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "homeSpread",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936513,
-                            "betSide": "home",
-                            "betType": "straight",
-                            "betDetails": "Spread:U. de Chile-2.5"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "away": {
-                    "open": {
-                      "line": "+0.5",
-                      "odds": "+105"
-                    },
-                    "close": {
-                      "line": "+0.5",
-                      "odds": "-115"
-                    },
-                    "current": {
-                      "line": "+2.5",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "awaySpread",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936513,
-                            "betSide": "away",
-                            "betType": "straight",
-                            "betDetails": "Spread:COQ+2.5"
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "moneyline": {
-                  "displayName": "Moneyline",
-                  "shortDisplayName": "ML",
-                  "home": {
-                    "open": {
-                      "odds": "-145"
-                    },
-                    "close": {
-                      "odds": "-110"
-                    },
-                    "current": {
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "home",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936513,
-                            "betSide": "home",
-                            "betType": "straight"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "away": {
-                    "open": {
-                      "odds": "+350"
-                    },
-                    "close": {
-                      "odds": "+310"
-                    },
-                    "current": {
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "away",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "chi.copa_chi",
-                            "sport": "soccer",
-                            "gameId": 401936513,
-                            "betSide": "away",
-                            "betType": "straight"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "draw": {
-                    "open": {
-                      "odds": "+285"
-                    },
-                    "close": {
-                      "odds": "+245"
-                    }
-                  }
-                },
-                "details": "U. de Chile -110"
-              }
+              null
             ],
             "wasSuspended": false,
             "playByPlayAvailable": true,
@@ -73566,16 +73094,16 @@
         ],
         "status": {
           "clock": 5400.0,
-          "displayClock": "90'+5'",
+          "displayClock": "90'+6'",
           "period": 2,
           "type": {
-            "id": "26",
-            "name": "STATUS_SECOND_HALF",
-            "state": "in",
-            "completed": false,
-            "description": "Second Half",
-            "detail": "90'+5'",
-            "shortDetail": "90'+5'"
+            "id": "28",
+            "name": "STATUS_FULL_TIME",
+            "state": "post",
+            "completed": true,
+            "description": "Full Time",
+            "detail": "FT",
+            "shortDetail": "FT"
           }
         },
         "venue": {
@@ -73585,13 +73113,13 @@
           {
             "language": "en-US",
             "rel": [
-              "live",
+              "summary",
               "desktop",
               "event"
             ],
-            "href": "https://www.espn.com/soccer/match/_/gameId/401936513",
-            "text": "Gamecast",
-            "shortText": "Live",
+            "href": "https://www.espn.com/soccer/match/_/gameId/401936513/coquimbo-unido-universidad-de-chile",
+            "text": "Summary",
+            "shortText": "Summary",
             "isExternal": false,
             "isPremium": false,
             "isHidden": false
@@ -74550,7 +74078,7 @@
                   "priority": 1
                 },
                 "drawOdds": {
-                  "moneyLine": 200,
+                  "moneyLine": 205,
                   "link": {
                     "language": "en-US",
                     "rel": [
@@ -74577,7 +74105,7 @@
                     },
                     "close": {
                       "line": "o2.5",
-                      "odds": "+105",
+                      "odds": "+110",
                       "link": {
                         "rel": [
                           "over",
@@ -74605,7 +74133,7 @@
                     },
                     "close": {
                       "line": "u2.5",
-                      "odds": "-155",
+                      "odds": "-150",
                       "link": {
                         "rel": [
                           "under",
@@ -74665,7 +74193,7 @@
                     },
                     "close": {
                       "line": "+0.5",
-                      "odds": "-195",
+                      "odds": "-190",
                       "link": {
                         "rel": [
                           "awaySpread",
@@ -74695,7 +74223,7 @@
                       "odds": "+140"
                     },
                     "close": {
-                      "odds": "+140",
+                      "odds": "+145",
                       "link": {
                         "rel": [
                           "home",
@@ -74745,7 +74273,7 @@
                       "odds": "+200"
                     },
                     "close": {
-                      "odds": "+200",
+                      "odds": "+205",
                       "link": {
                         "rel": [
                           "draw",
@@ -74766,7 +74294,7 @@
                     }
                   }
                 },
-                "details": "SSJ +140"
+                "details": "SSJ +145"
               }
             ],
             "wasSuspended": false,
@@ -74828,17 +74356,17 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 5160.0,
-              "displayClock": "86'",
+              "clock": 5400.0,
+              "displayClock": "90'+9'",
               "period": 2,
               "type": {
-                "id": "26",
-                "name": "STATUS_SECOND_HALF",
-                "state": "in",
-                "completed": false,
-                "description": "Second Half",
-                "detail": "86'",
-                "shortDetail": "86'"
+                "id": "28",
+                "name": "STATUS_FULL_TIME",
+                "state": "post",
+                "completed": true,
+                "description": "Full Time",
+                "detail": "FT",
+                "shortDetail": "FT"
               }
             },
             "venue": {
@@ -74875,7 +74403,7 @@
               "title": "Apertura - Semifinals",
               "totalCompetitions": 2
             },
-            "altGameNote": "Guatemalan Liga Nacional, Apertura - Semifinals - 1st Leg",
+            "altGameNote": "Guatemalan Liga Nacional, Apertura - Semifinals",
             "notes": [
               {
                 "text": "1st Leg",
@@ -74893,8 +74421,8 @@
                 "type": "team",
                 "order": 0,
                 "homeAway": "home",
-                "winner": false,
-                "form": "WLLWW",
+                "winner": true,
+                "form": "WWLLW",
                 "score": "3",
                 "team": {
                   "id": "7259",
@@ -75010,7 +74538,7 @@
                 "order": 1,
                 "homeAway": "away",
                 "winner": false,
-                "form": "DDDWW",
+                "form": "LDDDW",
                 "score": "0",
                 "team": {
                   "id": "7253",
@@ -75260,17 +74788,17 @@
           }
         ],
         "status": {
-          "clock": 5160.0,
-          "displayClock": "86'",
+          "clock": 5400.0,
+          "displayClock": "90'+9'",
           "period": 2,
           "type": {
-            "id": "26",
-            "name": "STATUS_SECOND_HALF",
-            "state": "in",
-            "completed": false,
-            "description": "Second Half",
-            "detail": "86'",
-            "shortDetail": "86'"
+            "id": "28",
+            "name": "STATUS_FULL_TIME",
+            "state": "post",
+            "completed": true,
+            "description": "Full Time",
+            "detail": "FT",
+            "shortDetail": "FT"
           }
         },
         "venue": {
@@ -75280,13 +74808,13 @@
           {
             "language": "en-US",
             "rel": [
-              "live",
+              "summary",
               "desktop",
               "event"
             ],
-            "href": "https://www.espn.com/soccer/match/_/gameId/401938818",
-            "text": "Gamecast",
-            "shortText": "Live",
+            "href": "https://www.espn.com/soccer/match/_/gameId/401938818/antigua-gfc-xelaju-mc",
+            "text": "Summary",
+            "shortText": "Summary",
             "isExternal": false,
             "isPremium": false,
             "isHidden": false
@@ -76864,16 +76392,17 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 0.0,
-              "displayClock": "0'",
+              "clock": 129.0,
+              "displayClock": "3'",
+              "period": 1,
               "type": {
-                "id": "1",
-                "name": "STATUS_SCHEDULED",
-                "state": "pre",
+                "id": "25",
+                "name": "STATUS_FIRST_HALF",
+                "state": "in",
                 "completed": false,
-                "description": "Scheduled",
-                "detail": "Thu, December 10th at 6:00 PM EST",
-                "shortDetail": "Scheduled"
+                "description": "First Half",
+                "detail": "3'",
+                "shortDetail": "3'"
               }
             },
             "venue": {
@@ -77093,16 +76622,17 @@
           }
         ],
         "status": {
-          "clock": 0.0,
-          "displayClock": "0'",
+          "clock": 129.0,
+          "displayClock": "3'",
+          "period": 1,
           "type": {
-            "id": "1",
-            "name": "STATUS_SCHEDULED",
-            "state": "pre",
+            "id": "25",
+            "name": "STATUS_FIRST_HALF",
+            "state": "in",
             "completed": false,
-            "description": "Scheduled",
-            "detail": "Thu, December 10th at 6:00 PM EST",
-            "shortDetail": "Scheduled"
+            "description": "First Half",
+            "detail": "3'",
+            "shortDetail": "3'"
           }
         },
         "venue": {
