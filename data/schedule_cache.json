@@ -37761,7 +37761,7 @@
   },
   "20261219": {
     "is_locked": false,
-    "last_fetched": 1797728611.3417187,
+    "last_fetched": 1797728994.6298041,
     "raw_events": [
       {
         "id": "401879203",
@@ -140472,13 +140472,13 @@
               "displayClock": "100'",
               "period": 5,
               "type": {
-                "id": "44",
-                "name": "STATUS_SHOOTOUT",
-                "state": "in",
-                "completed": false,
-                "description": "Shootout",
-                "detail": "Penalties",
-                "shortDetail": "Pens"
+                "id": "47",
+                "name": "STATUS_FINAL_PEN",
+                "state": "post",
+                "completed": true,
+                "description": "Final Score - After Penalties",
+                "detail": "FT-Pens",
+                "shortDetail": "FT-Pens"
               }
             },
             "venue": {
@@ -140503,7 +140503,7 @@
                 {
                   "id": "2919",
                   "uid": "s:600~t:2919",
-                  "winner": false,
+                  "winner": true,
                   "aggregateScore": 1.0
                 },
                 {
@@ -140513,15 +140513,15 @@
                   "aggregateScore": 1.0
                 }
               ],
-              "completed": false,
+              "completed": true,
               "title": "Finals",
               "totalCompetitions": 2
             },
-            "altGameNote": "Copa Colombia, Finals - 2nd Leg",
+            "altGameNote": "Copa Colombia, Finals",
             "notes": [
               {
-                "text": "2nd Leg - Tied on aggregate",
-                "headline": "2nd Leg - Tied on aggregate",
+                "text": "2nd Leg - Tied on aggregate - CAL win 4-3 on penalties",
+                "headline": "2nd Leg - Tied on aggregate - CAL win 4-3 on penalties",
                 "type": "event"
               }
             ],
@@ -140535,11 +140535,11 @@
                 "type": "team",
                 "order": 0,
                 "homeAway": "home",
-                "winner": false,
-                "form": "LDLWL",
+                "winner": true,
+                "form": "WLDLW",
                 "score": "1",
                 "aggregateScore": 1.0,
-                "shootoutScore": 1,
+                "shootoutScore": 4,
                 "team": {
                   "id": "2919",
                   "uid": "s:600~t:2919",
@@ -140654,10 +140654,10 @@
                 "order": 1,
                 "homeAway": "away",
                 "winner": false,
-                "form": "WLDLD",
+                "form": "LWLDL",
                 "score": "0",
                 "aggregateScore": 1.0,
-                "shootoutScore": 1,
+                "shootoutScore": 3,
                 "team": {
                   "id": "8109",
                   "uid": "s:600~t:8109",
@@ -140812,245 +140812,7 @@
               }
             ],
             "odds": [
-              {
-                "overUnder": 2.5,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "game",
-                    "desktop",
-                    "bets"
-                  ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35219479",
-                  "text": "Game",
-                  "shortText": "Game",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
-                },
-                "provider": {
-                  "id": "100",
-                  "name": "DraftKings",
-                  "priority": 1
-                },
-                "drawOdds": {
-                  "moneyLine": 230,
-                  "link": {
-                    "language": "en-US",
-                    "rel": [
-                      "draw",
-                      "desktop",
-                      "bets",
-                      "draftkings"
-                    ],
-                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35219479%3Foutcomes%3D0ML87744586_2",
-                    "text": "Draw Bet",
-                    "shortText": "Draw Bet",
-                    "isExternal": true,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                },
-                "total": {
-                  "displayName": "Total",
-                  "shortDisplayName": "Total",
-                  "over": {
-                    "open": {
-                      "line": "o2.5",
-                      "odds": "+130"
-                    },
-                    "close": {
-                      "line": "o2.5",
-                      "odds": "+110"
-                    },
-                    "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "over",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "col.copa",
-                            "sport": "soccer",
-                            "gameId": 401940751,
-                            "betSide": "over",
-                            "betType": "straight",
-                            "betDetails": "Over:null"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "under": {
-                    "open": {
-                      "line": "u2.5",
-                      "odds": "-200"
-                    },
-                    "close": {
-                      "line": "u2.5",
-                      "odds": "-155"
-                    },
-                    "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "under",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "col.copa",
-                            "sport": "soccer",
-                            "gameId": 401940751,
-                            "betSide": "under",
-                            "betType": "straight",
-                            "betDetails": "Under:null"
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "pointSpread": {
-                  "displayName": "Spread",
-                  "shortDisplayName": "Spread",
-                  "home": {
-                    "open": {
-                      "line": "-0.5",
-                      "odds": "+115"
-                    },
-                    "close": {
-                      "line": "-0.5",
-                      "odds": "-130"
-                    },
-                    "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "homeSpread",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "col.copa",
-                            "sport": "soccer",
-                            "gameId": 401940751,
-                            "betSide": "home",
-                            "betType": "straight",
-                            "betDetails": "Spread:CALnull"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "away": {
-                    "open": {
-                      "line": "+0.5",
-                      "odds": "-175"
-                    },
-                    "close": {
-                      "line": "+0.5",
-                      "odds": "-110"
-                    },
-                    "current": {
-                      "line": "OFF",
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "awaySpread",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "col.copa",
-                            "sport": "soccer",
-                            "gameId": 401940751,
-                            "betSide": "away",
-                            "betType": "straight",
-                            "betDetails": "Spread:AMEnull"
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "moneyline": {
-                  "displayName": "Moneyline",
-                  "shortDisplayName": "ML",
-                  "home": {
-                    "open": {
-                      "odds": "+120"
-                    },
-                    "close": {
-                      "odds": "-120"
-                    },
-                    "current": {
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "home",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "col.copa",
-                            "sport": "soccer",
-                            "gameId": 401940751,
-                            "betSide": "home",
-                            "betType": "straight"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "away": {
-                    "open": {
-                      "odds": "+230"
-                    },
-                    "close": {
-                      "odds": "+340"
-                    },
-                    "current": {
-                      "odds": "OFF",
-                      "link": {
-                        "rel": [
-                          "away",
-                          "bets"
-                        ],
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "col.copa",
-                            "sport": "soccer",
-                            "gameId": 401940751,
-                            "betSide": "away",
-                            "betType": "straight"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "draw": {
-                    "open": {
-                      "odds": "+185"
-                    },
-                    "close": {
-                      "odds": "+230"
-                    }
-                  }
-                },
-                "details": "CAL -120"
-              }
+              null
             ],
             "wasSuspended": false,
             "playByPlayAvailable": true,
@@ -141062,13 +140824,13 @@
           "displayClock": "100'",
           "period": 5,
           "type": {
-            "id": "44",
-            "name": "STATUS_SHOOTOUT",
-            "state": "in",
-            "completed": false,
-            "description": "Shootout",
-            "detail": "Penalties",
-            "shortDetail": "Pens"
+            "id": "47",
+            "name": "STATUS_FINAL_PEN",
+            "state": "post",
+            "completed": true,
+            "description": "Final Score - After Penalties",
+            "detail": "FT-Pens",
+            "shortDetail": "FT-Pens"
           }
         },
         "venue": {
@@ -141078,13 +140840,13 @@
           {
             "language": "en-US",
             "rel": [
-              "live",
+              "summary",
               "desktop",
               "event"
             ],
-            "href": "https://www.espn.com/soccer/match/_/gameId/401940751",
-            "text": "Gamecast",
-            "shortText": "Live",
+            "href": "https://www.espn.com/soccer/match/_/gameId/401940751/america-de-cali-once-caldas",
+            "text": "Summary",
+            "shortText": "Summary",
             "isExternal": false,
             "isPremium": false,
             "isHidden": false
@@ -146566,17 +146328,17 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 2760.0,
-              "displayClock": "46'",
+              "clock": 3120.0,
+              "displayClock": "52'",
               "period": 2,
               "type": {
-                "id": "26",
-                "name": "STATUS_SECOND_HALF",
+                "id": "2",
+                "name": "STATUS_IN_PROGRESS",
                 "state": "in",
                 "completed": false,
-                "description": "Second Half",
-                "detail": "46'",
-                "shortDetail": "46'"
+                "description": "In Progress",
+                "detail": "52'",
+                "shortDetail": "52'"
               }
             },
             "venue": {
@@ -146910,17 +146672,17 @@
           }
         ],
         "status": {
-          "clock": 2760.0,
-          "displayClock": "46'",
+          "clock": 3120.0,
+          "displayClock": "52'",
           "period": 2,
           "type": {
-            "id": "26",
-            "name": "STATUS_SECOND_HALF",
+            "id": "2",
+            "name": "STATUS_IN_PROGRESS",
             "state": "in",
             "completed": false,
-            "description": "Second Half",
-            "detail": "46'",
-            "shortDetail": "46'"
+            "description": "In Progress",
+            "detail": "52'",
+            "shortDetail": "52'"
           }
         },
         "venue": {
