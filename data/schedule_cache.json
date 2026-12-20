@@ -37761,7 +37761,7 @@
   },
   "20261219": {
     "is_locked": false,
-    "last_fetched": 1797740300.8259888,
+    "last_fetched": 1797740689.7084308,
     "raw_events": [
       {
         "id": "401879203",
@@ -147448,13 +147448,13 @@
               "displayClock": "120'",
               "period": 5,
               "type": {
-                "id": "44",
-                "name": "STATUS_SHOOTOUT",
-                "state": "in",
-                "completed": false,
-                "description": "Shootout",
-                "detail": "Penalties",
-                "shortDetail": "Pens"
+                "id": "47",
+                "name": "STATUS_FINAL_PEN",
+                "state": "post",
+                "completed": true,
+                "description": "Final Score - After Penalties",
+                "detail": "FT-Pens",
+                "shortDetail": "FT-Pens"
               }
             },
             "venue": {
@@ -147471,7 +147471,13 @@
               }
             },
             "altGameNote": "Salvadoran Primera",
-            "notes": [],
+            "notes": [
+              {
+                "text": "Internacional Santa Tecla win 3-1 on penalties",
+                "headline": "Internacional Santa Tecla win 3-1 on penalties",
+                "type": "event"
+              }
+            ],
             "geoBroadcasts": [],
             "broadcasts": [],
             "broadcast": "",
@@ -147483,9 +147489,9 @@
                 "order": 0,
                 "homeAway": "home",
                 "winner": false,
-                "form": "DLWWW",
+                "form": "LLWWW",
                 "score": "0",
-                "shootoutScore": 0,
+                "shootoutScore": 1,
                 "team": {
                   "id": "7229",
                   "uid": "s:600~t:7229",
@@ -147599,10 +147605,10 @@
                 "type": "team",
                 "order": 1,
                 "homeAway": "away",
-                "winner": false,
-                "form": "DLWDW",
+                "winner": true,
+                "form": "WLWDW",
                 "score": "0",
-                "shootoutScore": 1,
+                "shootoutScore": 3,
                 "team": {
                   "id": "131295",
                   "uid": "s:600~t:131295",
@@ -147725,13 +147731,13 @@
           "displayClock": "120'",
           "period": 5,
           "type": {
-            "id": "44",
-            "name": "STATUS_SHOOTOUT",
-            "state": "in",
-            "completed": false,
-            "description": "Shootout",
-            "detail": "Penalties",
-            "shortDetail": "Pens"
+            "id": "47",
+            "name": "STATUS_FINAL_PEN",
+            "state": "post",
+            "completed": true,
+            "description": "Final Score - After Penalties",
+            "detail": "FT-Pens",
+            "shortDetail": "FT-Pens"
           }
         },
         "venue": {
@@ -147741,13 +147747,13 @@
           {
             "language": "en-US",
             "rel": [
-              "live",
+              "summary",
               "desktop",
               "event"
             ],
-            "href": "https://www.espn.com/soccer/match/_/gameId/401943428",
-            "text": "Gamecast",
-            "shortText": "Live",
+            "href": "https://www.espn.com/soccer/match/_/gameId/401943428/internacional-santa-tecla-cd-fas",
+            "text": "Summary",
+            "shortText": "Summary",
             "isExternal": false,
             "isPremium": false,
             "isHidden": false
