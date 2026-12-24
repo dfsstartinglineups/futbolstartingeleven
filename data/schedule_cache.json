@@ -9582,7 +9582,7 @@
   },
   "20261223": {
     "is_locked": false,
-    "last_fetched": 1798077514.2858467,
+    "last_fetched": 1798077947.1008623,
     "raw_events": [
       {
         "id": "401939382",
@@ -13175,7 +13175,7 @@
             "startDate": "2026-12-23T18:00Z",
             "attendance": 0,
             "timeValid": true,
-            "recent": true,
+            "recent": false,
             "status": {
               "clock": 5400.0,
               "displayClock": "90'+10'",
@@ -15725,16 +15725,17 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 0.0,
-              "displayClock": "0'",
+              "clock": 300.0,
+              "displayClock": "5'",
+              "period": 1,
               "type": {
-                "id": "1",
-                "name": "STATUS_SCHEDULED",
-                "state": "pre",
+                "id": "25",
+                "name": "STATUS_FIRST_HALF",
+                "state": "in",
                 "completed": false,
-                "description": "Scheduled",
-                "detail": "Wed, December 23rd at 9:00 PM EST",
-                "shortDetail": "Scheduled"
+                "description": "First Half",
+                "detail": "5'",
+                "shortDetail": "5'"
               }
             },
             "venue": {
@@ -15771,7 +15772,7 @@
               "title": "Apertura - Finals",
               "totalCompetitions": 2
             },
-            "altGameNote": "Liga FPD, Finals",
+            "altGameNote": "Liga FPD, Finals - 1st Leg",
             "notes": [
               {
                 "text": "1st Leg",
@@ -16082,13 +16083,17 @@
                     },
                     "close": {
                       "line": "o2.5",
-                      "odds": "+140",
+                      "odds": "+140"
+                    },
+                    "current": {
+                      "line": "o1.5",
+                      "odds": "-209",
                       "link": {
                         "rel": [
                           "over",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0OU87794980O250_1",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0OU87795008O150_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -16097,7 +16102,7 @@
                             "gameId": 401915250,
                             "betSide": "over",
                             "betType": "straight",
-                            "betDetails": "Over:2.5"
+                            "betDetails": "Over:1.5"
                           }
                         }
                       }
@@ -16110,13 +16115,17 @@
                     },
                     "close": {
                       "line": "u2.5",
-                      "odds": "-195",
+                      "odds": "-195"
+                    },
+                    "current": {
+                      "line": "u1.5",
+                      "odds": "+143",
                       "link": {
                         "rel": [
                           "under",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0OU87794980U250_3",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0OU87795008U150_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -16125,7 +16134,7 @@
                             "gameId": 401915250,
                             "betSide": "under",
                             "betType": "straight",
-                            "betDetails": "Under:2.5"
+                            "betDetails": "Under:1.5"
                           }
                         }
                       }
@@ -16142,13 +16151,16 @@
                     },
                     "close": {
                       "line": "-0.5",
-                      "odds": "+120",
+                      "odds": "+120"
+                    },
+                    "current": {
+                      "line": "OFF",
+                      "odds": "OFF",
                       "link": {
                         "rel": [
                           "homeSpread",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0HC87794983N50_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -16157,7 +16169,7 @@
                             "gameId": 401915250,
                             "betSide": "home",
                             "betType": "straight",
-                            "betDetails": "Spread:ALA-0.5"
+                            "betDetails": "Spread:ALAnull"
                           }
                         }
                       }
@@ -16170,13 +16182,16 @@
                     },
                     "close": {
                       "line": "+0.5",
-                      "odds": "-165",
+                      "odds": "-165"
+                    },
+                    "current": {
+                      "line": "OFF",
+                      "odds": "OFF",
                       "link": {
                         "rel": [
                           "awaySpread",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0HC87794983P50_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -16185,7 +16200,7 @@
                             "gameId": 401915250,
                             "betSide": "away",
                             "betType": "straight",
-                            "betDetails": "Spread:CAR+0.5"
+                            "betDetails": "Spread:CARnull"
                           }
                         }
                       }
@@ -16200,13 +16215,15 @@
                       "odds": "+130"
                     },
                     "close": {
-                      "odds": "+125",
+                      "odds": "+125"
+                    },
+                    "current": {
+                      "odds": "OFF",
                       "link": {
                         "rel": [
                           "home",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0ML87794960_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -16225,13 +16242,15 @@
                       "odds": "+215"
                     },
                     "close": {
-                      "odds": "+255",
+                      "odds": "+255"
+                    },
+                    "current": {
+                      "odds": "OFF",
                       "link": {
                         "rel": [
                           "away",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0ML87794960_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -16250,24 +16269,7 @@
                       "odds": "+185"
                     },
                     "close": {
-                      "odds": "+180",
-                      "link": {
-                        "rel": [
-                          "draw",
-                          "bets"
-                        ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241797%3Foutcomes%3D0ML87794960_2",
-                        "tracking": {
-                          "campaign": "betting-integrations",
-                          "tags": {
-                            "league": "crc.1",
-                            "sport": "soccer",
-                            "gameId": 401915250,
-                            "betSide": "draw",
-                            "betType": "straight"
-                          }
-                        }
-                      }
+                      "odds": "+180"
                     }
                   }
                 },
@@ -16280,16 +16282,17 @@
           }
         ],
         "status": {
-          "clock": 0.0,
-          "displayClock": "0'",
+          "clock": 300.0,
+          "displayClock": "5'",
+          "period": 1,
           "type": {
-            "id": "1",
-            "name": "STATUS_SCHEDULED",
-            "state": "pre",
+            "id": "25",
+            "name": "STATUS_FIRST_HALF",
+            "state": "in",
             "completed": false,
-            "description": "Scheduled",
-            "detail": "Wed, December 23rd at 9:00 PM EST",
-            "shortDetail": "Scheduled"
+            "description": "First Half",
+            "detail": "5'",
+            "shortDetail": "5'"
           }
         },
         "venue": {
@@ -16299,13 +16302,13 @@
           {
             "language": "en-US",
             "rel": [
-              "summary",
+              "live",
               "desktop",
               "event"
             ],
-            "href": "https://www.espn.com/soccer/match/_/gameId/401915250/cartagines-alajuelense",
-            "text": "Summary",
-            "shortText": "Summary",
+            "href": "https://www.espn.com/soccer/match/_/gameId/401915250",
+            "text": "Gamecast",
+            "shortText": "Live",
             "isExternal": false,
             "isPremium": false,
             "isHidden": false
