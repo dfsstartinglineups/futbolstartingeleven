@@ -17447,7 +17447,7 @@
   },
   "20261228": {
     "is_locked": false,
-    "last_fetched": 1798490628.3365738,
+    "last_fetched": 1798490935.2971473,
     "raw_events": [
       {
         "id": "401892113",
@@ -20444,16 +20444,17 @@
             "timeValid": true,
             "recent": true,
             "status": {
-              "clock": 0.0,
-              "displayClock": "0'",
+              "clock": 60.0,
+              "displayClock": "1'",
+              "period": 1,
               "type": {
-                "id": "1",
-                "name": "STATUS_SCHEDULED",
-                "state": "pre",
+                "id": "25",
+                "name": "STATUS_FIRST_HALF",
+                "state": "in",
                 "completed": false,
-                "description": "Scheduled",
-                "detail": "Mon, December 28th at 3:45 PM EST",
-                "shortDetail": "Scheduled"
+                "description": "First Half",
+                "detail": "1'",
+                "shortDetail": "1'"
               }
             },
             "venue": {
@@ -20643,88 +20644,6 @@
                     "abbreviation": "SHOT",
                     "displayValue": "0"
                   }
-                ],
-                "leaders": [
-                  {
-                    "name": "goals",
-                    "displayName": "Goals",
-                    "shortDisplayName": "Goals",
-                    "abbreviation": "G",
-                    "leaders": [
-                      {
-                        "displayValue": "8",
-                        "value": 8.0,
-                        "athlete": {
-                          "id": "292268",
-                          "displayName": "Borja Sainz",
-                          "shortName": "B. Sainz",
-                          "fullName": "Borja Sainz",
-                          "jersey": "17",
-                          "active": true,
-                          "team": {
-                            "id": "437"
-                          },
-                          "links": [
-                            {
-                              "rel": [
-                                "playercard",
-                                "desktop",
-                                "athlete"
-                              ],
-                              "href": "https://www.espn.com/soccer/player/_/id/292268/borja-sainz",
-                              "isHidden": false
-                            }
-                          ],
-                          "position": {
-                            "abbreviation": "F"
-                          }
-                        },
-                        "team": {
-                          "id": "437"
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "name": "goalsLeaders",
-                    "displayName": "Goals",
-                    "shortDisplayName": "Goals",
-                    "abbreviation": "G",
-                    "leaders": [
-                      {
-                        "displayValue": "8",
-                        "value": 8.0,
-                        "athlete": {
-                          "id": "292268",
-                          "displayName": "Borja Sainz",
-                          "shortName": "B. Sainz",
-                          "fullName": "Borja Sainz",
-                          "jersey": "17",
-                          "active": true,
-                          "team": {
-                            "id": "437"
-                          },
-                          "links": [
-                            {
-                              "rel": [
-                                "playercard",
-                                "desktop",
-                                "athlete"
-                              ],
-                              "href": "https://www.espn.com/soccer/player/_/id/292268/borja-sainz",
-                              "isHidden": false
-                            }
-                          ],
-                          "position": {
-                            "abbreviation": "F"
-                          }
-                        },
-                        "team": {
-                          "id": "437"
-                        }
-                      }
-                    ]
-                  }
                 ]
               },
               {
@@ -20895,88 +20814,6 @@
                     "abbreviation": "SHOT",
                     "displayValue": "0"
                   }
-                ],
-                "leaders": [
-                  {
-                    "name": "goals",
-                    "displayName": "Goals",
-                    "shortDisplayName": "Goals",
-                    "abbreviation": "G",
-                    "leaders": [
-                      {
-                        "displayValue": "2",
-                        "value": 2.0,
-                        "athlete": {
-                          "id": "306580",
-                          "displayName": "Miguel Baeza",
-                          "shortName": "M. Baeza",
-                          "fullName": "Miguel Baeza",
-                          "jersey": "8",
-                          "active": true,
-                          "team": {
-                            "id": "3472"
-                          },
-                          "links": [
-                            {
-                              "rel": [
-                                "playercard",
-                                "desktop",
-                                "athlete"
-                              ],
-                              "href": "https://www.espn.com/soccer/player/_/id/306580/miguel-baeza",
-                              "isHidden": false
-                            }
-                          ],
-                          "position": {
-                            "abbreviation": "M"
-                          }
-                        },
-                        "team": {
-                          "id": "3472"
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "name": "goalsLeaders",
-                    "displayName": "Goals",
-                    "shortDisplayName": "Goals",
-                    "abbreviation": "G",
-                    "leaders": [
-                      {
-                        "displayValue": "2",
-                        "value": 2.0,
-                        "athlete": {
-                          "id": "306580",
-                          "displayName": "Miguel Baeza",
-                          "shortName": "M. Baeza",
-                          "fullName": "Miguel Baeza",
-                          "jersey": "8",
-                          "active": true,
-                          "team": {
-                            "id": "3472"
-                          },
-                          "links": [
-                            {
-                              "rel": [
-                                "playercard",
-                                "desktop",
-                                "athlete"
-                              ],
-                              "href": "https://www.espn.com/soccer/player/_/id/306580/miguel-baeza",
-                              "isHidden": false
-                            }
-                          ],
-                          "position": {
-                            "abbreviation": "M"
-                          }
-                        },
-                        "team": {
-                          "id": "3472"
-                        }
-                      }
-                    ]
-                  }
                 ]
               }
             ],
@@ -21046,13 +20883,17 @@
                     },
                     "close": {
                       "line": "o3.5",
-                      "odds": "-105",
+                      "odds": "-105"
+                    },
+                    "current": {
+                      "line": "o3.5",
+                      "odds": "-114",
                       "link": {
                         "rel": [
                           "over",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0OU87791671O350_1",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0OU87791689O350_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -21074,13 +20915,17 @@
                     },
                     "close": {
                       "line": "u3.5",
+                      "odds": "-125"
+                    },
+                    "current": {
+                      "line": "u3.5",
                       "odds": "-125",
                       "link": {
                         "rel": [
                           "under",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0OU87791671U350_3",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0OU87791689U350_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -21106,13 +20951,17 @@
                     },
                     "close": {
                       "line": "-2.5",
-                      "odds": "-105",
+                      "odds": "-105"
+                    },
+                    "current": {
+                      "line": "-2.5",
+                      "odds": "-120",
                       "link": {
                         "rel": [
                           "homeSpread",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0HC87791676N250_1",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0HC87791690N250_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -21134,13 +20983,17 @@
                     },
                     "close": {
                       "line": "+2.5",
-                      "odds": "-130",
+                      "odds": "-130"
+                    },
+                    "current": {
+                      "line": "+2.5",
+                      "odds": "-120",
                       "link": {
                         "rel": [
                           "awaySpread",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0HC87791676P250_3",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0HC87791690P250_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -21164,13 +21017,16 @@
                       "odds": "-1000"
                     },
                     "close": {
-                      "odds": "-900",
+                      "odds": "-900"
+                    },
+                    "current": {
+                      "odds": "-1200",
                       "link": {
                         "rel": [
                           "home",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0ML87791537_1",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0ML87791684_1",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -21189,13 +21045,16 @@
                       "odds": "+1600"
                     },
                     "close": {
-                      "odds": "+1800",
+                      "odds": "+1800"
+                    },
+                    "current": {
+                      "odds": "+2500",
                       "link": {
                         "rel": [
                           "away",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0ML87791537_3",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0ML87791684_3",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -21214,13 +21073,16 @@
                       "odds": "+800"
                     },
                     "close": {
-                      "odds": "+900",
+                      "odds": "+900"
+                    },
+                    "current": {
+                      "odds": "+850",
                       "link": {
                         "rel": [
                           "draw",
                           "bets"
                         ],
-                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0ML87791537_2",
+                        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35240176%3Foutcomes%3D0ML87791684_2",
                         "tracking": {
                           "campaign": "betting-integrations",
                           "tags": {
@@ -21244,16 +21106,17 @@
           }
         ],
         "status": {
-          "clock": 0.0,
-          "displayClock": "0'",
+          "clock": 60.0,
+          "displayClock": "1'",
+          "period": 1,
           "type": {
-            "id": "1",
-            "name": "STATUS_SCHEDULED",
-            "state": "pre",
+            "id": "25",
+            "name": "STATUS_FIRST_HALF",
+            "state": "in",
             "completed": false,
-            "description": "Scheduled",
-            "detail": "Mon, December 28th at 3:45 PM EST",
-            "shortDetail": "Scheduled"
+            "description": "First Half",
+            "detail": "1'",
+            "shortDetail": "1'"
           }
         },
         "venue": {
@@ -21263,13 +21126,41 @@
           {
             "language": "en-US",
             "rel": [
-              "summary",
+              "live",
               "desktop",
               "event"
             ],
-            "href": "https://www.espn.com/soccer/match/_/gameId/401885352/cd-nacional-fc-porto",
-            "text": "Summary",
-            "shortText": "Summary",
+            "href": "https://www.espn.com/soccer/match/_/gameId/401885352",
+            "text": "Gamecast",
+            "shortText": "Live",
+            "isExternal": false,
+            "isPremium": false,
+            "isHidden": false
+          },
+          {
+            "language": "en-US",
+            "rel": [
+              "team-stats",
+              "desktop",
+              "event"
+            ],
+            "href": "https://www.espn.com/soccer/team-stats/_/gameId/401885352/league/por.1",
+            "text": "Team Stats",
+            "shortText": "Team Stats",
+            "isExternal": false,
+            "isPremium": false,
+            "isHidden": false
+          },
+          {
+            "language": "en-US",
+            "rel": [
+              "player-stats",
+              "desktop",
+              "event"
+            ],
+            "href": "https://www.espn.com/soccer/player-stats/_/gameId/401885352/league/por.1",
+            "text": "Player Stats",
+            "shortText": "Player Stats",
             "isExternal": false,
             "isPremium": false,
             "isHidden": false
